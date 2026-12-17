@@ -2,7 +2,10 @@
 * {
     box-sizing: border-box;
 }
-
+/* Add by heang */
+html{
+    scroll-behavior: smooth;
+}
 html, body {
     margin: 0;
     padding: 0;
@@ -15,6 +18,12 @@ body {
     line-height: 1.65;
 }
 
+/* add by heang  and this use to make the space bwtween letter and screen edges*/
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
 /* Header */
 .site-header {
     background-color: #143327;
@@ -259,22 +268,24 @@ body {
     gap: 0.65rem;
     margin-bottom: 3rem;
 }
-
+/* UPDATE By heang*/
 .experience-nav a {
-    padding: 0.45rem 1.1rem;
+    padding: 0.42rem 0.95rem;        /* matches .jump-pill padding */
     border-radius: 999px;
-    font-size: 0.88rem;
-    font-weight: 700;
-    background-color: #d4a84b;
+    font-size: 0.86rem;              /* matches .jump-pill font size */
+    font-weight: 600;                /* changed from 700 to 600 */
+    background-color: #fbf9f5;       /* changed from #d4a84b (gold) to #fbf9f5 (cream) */
     color: #143327;
-    border: 2px solid  #143327;
-
+    border: none;                    /* changed from 2px solid #143327 so no border shows */
+    text-decoration: none;           /* explicitly removes any underline */
+    transition: all 0.2s ease;       /* smooth hover transition */
 }
 
 .experience-nav a:hover {
     background-color: #143327;
     color: #d4a84b;
     border-color: #143327;
+    text-decoration: none;           /* keeps underline off on hover */
 }
 
 .experience-detail-card {
@@ -414,6 +425,18 @@ body {
     color: #143327;
     border-color: #d4a84b;
 }
+/* Add by heang */
+.experience-button {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.2s;
+}
+
+.experience-button:hover {
+    color: #d4a84b;
+    text-decoration: none;
+}
 
 .experience-ending {
     background-color: #143327;
@@ -466,6 +489,12 @@ body {
 .footer-col ul {
     list-style: none;
     padding: 0;
+}
+/* Add By heang */
+.footer-col ul li a{
+    color: #d8e3dd;
+    text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 .footer-col ul li a:hover {
