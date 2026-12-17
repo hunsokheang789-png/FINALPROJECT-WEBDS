@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siem Reap Local Guide | Destination Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">SR</span>
+        <div>
+          <span class="brand-title">Siem Reap Local Guide</span>
+          <span class="brand-sub khmer-text">តោះទៅ chill នៅសៀមរាប!</span>
+        </div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destination.html" class="active">Destinations</a></li>
+          <li><a href="Experience.html">Experiences</a></li>
+          <li><a href="travel-guide.html">Travel Guide</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Siem Reap Destinations: Temples, Nature &amp; City</h1>
+        <p>Click a category tab to view temples only, natural places like Phnom Kulen mountain and waterfalls, or city spots like Pub Street and Night Market.</p>
+      </div>
+    </section>
+
+    <!-- Pure CSS Filter Section (No JavaScript) -->
+    <div class="filter-section">
+      <input type="radio" name="dest-filter" id="filter-all" checked />
+      <input type="radio" name="dest-filter" id="filter-temples" />
+      <input type="radio" name="dest-filter" id="filter-nature" />
+      <input type="radio" name="dest-filter" id="filter-city" />
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-bar">
+        <div class="container filter-controls">
+          <span class="quick-jump-label">Category:</span>
+          <label for="filter-all" class="filter-tab">All Places (12)</label>
+          <label for="filter-temples" class="filter-tab">Temples Only (6)</label>
+          <label for="filter-nature" class="filter-tab">Nature &amp; Natural Places (4)</label>
+          <label for="filter-city" class="filter-tab">City &amp; Nightlife (2)</label>
+        </div>
+      </div>
+
+      <!-- Jump Pills (Filtered by Selected Category via Pure CSS) -->
+      <div class="quick-jump">
+        <div class="container quick-jump-inner">
+          <span class="quick-jump-label">Jump to Place:</span>
+
+          <span class="jump-group-temples">
+            <a href="#angkor-wat" class="jump-pill">Angkor Wat</a>
+            <a href="#bayon" class="jump-pill">Bayon Temple</a>
+            <a href="#ta-prohm" class="jump-pill">Ta Prohm</a>
+            <a href="#banteay-srei" class="jump-pill">Banteay Srei</a>
+            <a href="#beng-mealea" class="jump-pill">Beng Mealea</a>
+            <a href="#preah-khan" class="jump-pill">Preah Khan</a>
+          </span>
+
+          <span class="jump-group-nature">
+            <a href="#phnom-kulen" class="jump-pill">Phnom Kulen (Mountain &amp; Waterfall)</a>
+            <a href="#west-baray" class="jump-pill">West Baray (Lake)</a>
+            <a href="#kampong-phluk" class="jump-pill">Kampong Phluk (Village &amp; Lake)</a>
+            <a href="#lotus-farm" class="jump-pill">Lotus Farm (Garden)</a>
+          </span>
+
+          <span class="jump-group-city">
+            <a href="#pub-street" class="jump-pill">Pub Street</a>
+            <a href="#night-market" class="jump-pill">Night Market</a>
+          </span>
+        </div>
+      </div>
+
+      <!-- SECTION 1: TEMPLES ONLY -->
+      <section class="section category-temples" id="temples-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Temples</span>
+            <h2>Temples in Siem Reap (6 Temples)</h2>
+            <p>Historic Khmer temples—separate from natural spots like Phnom Kulen mountain.</p>
+          </div>
+
+          <!-- Temple List Box -->
+          <!-- <div class="temple-directory-box">
+            <h3>Temple List (Click Any Temple to Jump)</h3>
+            <div class="temple-list-grid">
+              <a href="#angkor-wat">1. Angkor Wat (ប្រាសាទអង្គរវត្ត)</a>
+              <a href="#bayon">2. Bayon Temple (ប្រាសាទបាយ័ន)</a>
+              <a href="#ta-prohm">3. Ta Prohm (ប្រាសាទតាព្រហ្ម)</a>
+              <a href="#banteay-srei">4. Banteay Srei (ប្រាសាទបន្ទាយស្រី)</a>
+              <a href="#beng-mealea">5. Beng Mealea (ប្រាសាទបឹងមាលា)</a>
+              <a href="#preah-khan">6. Preah Khan (ប្រាសាទព្រះខ័ន)</a>
+            </div>
+          </div> -->
+
+          <!-- 1. Angkor Wat -->
+          <article class="dest-detail-card" id="angkor-wat">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="angkor-wat.jpg"
+                  alt="Angkor Wat temple towers reflected at sunrise"
+                />
+                <span class="dest-badge-overlay">Temple 01 • World Heritage</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Angkor Wat</h3>
+                    <span class="dest-khmer-name khmer-text">ប្រាសាទអង្គរវត្ត</span>
+                  </div>
+                  <p class="dest-summary">
+                    Built in the early 12th century by King Suryavarman II, Angkor Wat is the largest religious monument in the world and Cambodia's national symbol, celebrated for its balance, long narrative galleries, and tranquil lotus-pond reflections.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Sunrise reflection by the northern pond</li>
+                    <li>Detailed sandstone bas-relief corridors</li>
+                    <li>Upper sanctuary with wide temple views</li>
+                    <li>Spacious outer moats and causeways</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">~6 km North of Town</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">5:15 AM – 8:30 AM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Cover shoulders &amp; knees</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Bayon Temple -->
+          <article class="dest-detail-card" id="bayon">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="Bayon-Temple.webp"
+                  alt="Bayon Temple stone carvings in Angkor Thom"
+                />
+                <span class="dest-badge-overlay">Temple 02 • Smiling Faces</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Bayon Temple</h3>
+                    <span class="dest-khmer-name khmer-text">ប្រាសាទបាយ័ន</span>
+                  </div>
+                  <p class="dest-summary">
+                    Standing at the center of the ancient walled city of Angkor Thom, Bayon is famous for over 200 serene, smiling faces carved across its stone towers, paired with lively scenes of everyday Khmer life and river boats.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Signature smiling stone face towers</li>
+                    <li>Carvings of markets, battles &amp; daily life</li>
+                    <li>Inside the historic Angkor Thom walls</li>
+                    <li>Changing light and shadows all day</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">Angkor Thom Center</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">8:00 AM or 3:30 PM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Step carefully on stairs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Ta Prohm -->
+          <article class="dest-detail-card" id="ta-prohm">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="ta-prohm.jpg"
+                  alt="Ancient tree roots growing over Ta Prohm temple"
+                />
+                <span class="dest-badge-overlay">Temple 03 • Jungle Roots</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Ta Prohm</h3>
+                    <span class="dest-khmer-name khmer-text">ប្រាសាទតាព្រហ្ម</span>
+                  </div>
+                  <p class="dest-summary">
+                    Constructed in the late 12th and early 13th centuries, Ta Prohm blends ancient Khmer masonry with giant silk-cotton and strangler fig roots wrapping over walls, doorways, and shaded forest courtyards.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Massive tree roots hugging stone walls</li>
+                    <li>Cool forest shade along walking paths</li>
+                    <li>Atmospheric galleries and courtyards</li>
+                    <li>Classic stop on the Small Circuit</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">Angkor Small Circuit</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">7:30 AM – 10:00 AM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Wear sturdy walking shoes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Banteay Srei -->
+          <article class="dest-detail-card" id="banteay-srei">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="Banteay-Srei.jpg"
+                  alt="Intricate stone temple carvings in Southeast Asia"
+                />
+                <span class="dest-badge-overlay">Temple 04 • Pink Sandstone</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Banteay Srei</h3>
+                    <span class="dest-khmer-name khmer-text">ប្រាសាទបន្ទាយស្រី</span>
+                  </div>
+                  <p class="dest-summary">
+                    Often called the "Citadel of Women," Banteay Srei is smaller in scale than Angkor Wat but famous for its rose-tinted sandstone and remarkably crisp, lace-like lintel and pediment carvings.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Warm pink-hued sandstone walls</li>
+                    <li>Ultra-detailed floral and myth carvings</li>
+                    <li>Compact, easy-to-explore layout</li>
+                    <li>Surrounded by peaceful rural scenery</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">~37 km Northeast</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">7:30 AM – 9:30 AM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Pair with northern route</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Beng Mealea -->
+          <article class="dest-detail-card" id="beng-mealea">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="Beng-Mealea.jpg"
+                  alt="Lush tropical foliage around ancient ruins"
+                />
+                <span class="dest-badge-overlay">Temple 05 • Forest Ruins</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Beng Mealea</h3>
+                    <span class="dest-khmer-name khmer-text">ប្រាសាទបឹងមាលា</span>
+                  </div>
+                  <p class="dest-summary">
+                    Built on a grand scale similar to Angkor Wat, Beng Mealea feels like a quiet forest discovery where moss-covered sandstone blocks, fallen lintels, and dense greenery create a dramatic, adventurous setting.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Mossy blocks reclaimed by forest</li>
+                    <li>Wooden walkways through ruin corridors</li>
+                    <li>Quieter, off-the-beaten-path feel</li>
+                    <li>Photogenic overgrown archways</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">~65 km East of Town</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">8:30 AM – 11:30 AM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Allow half-day travel</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Preah Khan -->
+          <article class="dest-detail-card" id="preah-khan">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="Preah-khan.jpg"
+                  alt="Preah Khan temple corridors and stone pillars"
+                />
+                <span class="dest-badge-overlay">Temple 06 • Grand Circuit</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Preah Khan</h3>
+                    <span class="dest-khmer-name khmer-text">ប្រាសាទព្រះខ័ន</span>
+                  </div>
+                  <p class="dest-summary">
+                    A vast 12th-century temple complex built by King Jayavarman VII, featuring long vaulted galleries, a distinctive two-story stone structure, and peaceful tree-lined avenues with fewer crowds than Angkor Wat.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Long atmospheric stone corridors</li>
+                    <li>Classic two-story rounded pillar hall</li>
+                    <li>Calm, spacious temple grounds</li>
+                    <li>Key stop on the Angkor Grand Circuit</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">Angkor Grand Circuit</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">8:30 AM – 11:00 AM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Carry water for long walks</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: NATURE, MOUNTAIN, WATERFALL & LOCAL SPOTS -->
+      <section class="section section-alt category-nature" id="nature-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Nature &amp; Natural Places</span>
+            <h2>Mountains, Waterfalls, Lakes &amp; Local Spots</h2>
+            <p>Natural places in Siem Reap—such as Phnom Kulen mountain &amp; waterfall, sunset lakes, stilt villages, and lotus gardens.</p>
+          </div>
+
+          <!-- 7. Phnom Kulen -->
+          <article class="dest-detail-card" id="phnom-kulen">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="phnom-kulen.jpg"
+                  alt="Forest waterfall at Phnom Kulen National Park"
+                />
+                <span class="dest-badge-overlay">Mountain &amp; Waterfall</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Phnom Kulen National Park</h3>
+                    <span class="dest-khmer-name khmer-text">ឧទ្យានជាតិភ្នំគូលែន</span>
+                  </div>
+                  <p class="dest-summary">
+                    A sacred mountain and forest national park north of Siem Reap—a natural place known for its multi-tier forest waterfall, river carvings at Kbal Spean, and cool mountain air.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Sacred mountain &amp; forest national park</li>
+                    <li>Refreshing multi-tier waterfall pools</li>
+                    <li>Kbal Spean river carvings in the woods</li>
+                    <li>Popular weekend nature trip for groups</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">~48 km Northeast</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">Morning – Midday</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Pack change of clothes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. West Baray -->
+          <article class="dest-detail-card" id="west-baray">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="west-baray.jpg"
+                  alt="Sunset view over water at West Baray"
+                />
+                <span class="dest-badge-overlay">Lakeside Chill</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>West Baray (Baray Teuk Thla)</h3>
+                    <span class="dest-khmer-name khmer-text">បារាយណ៍ទឹកថ្លា</span>
+                  </div>
+                  <p class="dest-summary">
+                    A vast ancient reservoir that remains a favorite laid-back hangout for locals and domestic travelers looking to rest in a breezy hut, snack on local treats, and watch the sunset.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Wide water views and evening breeze</li>
+                    <li>Shaded huts and relaxed hangout vibe</li>
+                    <li>Fresh local snacks and cold drinks</li>
+                    <li>Close to the city for easy visits</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">~11 km West of City</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">4:00 PM – 6:30 PM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Agree on hut fee early</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Kampong Phluk -->
+          <article class="dest-detail-card" id="kampong-phluk">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="kampong-phluk.jpg"
+                  alt="Waterways and stilt village near Tonle Sap Lake"
+                />
+                <span class="dest-badge-overlay">Stilt Village &amp; Lake</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Kampong Phluk Floating Village</h3>
+                    <span class="dest-khmer-name khmer-text">កំពង់ភ្លុក</span>
+                  </div>
+                  <p class="dest-summary">
+                    A unique lakeside community near Tonlé Sap Lake featuring tall wooden stilt houses built for changing water levels, narrow flooded-forest channels, and quiet boat rides into surrounding wetlands.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>High stilt houses above water channels</li>
+                    <li>Wooden boat tours through flooded trees</li>
+                    <li>Traditional fishing village lifestyle</li>
+                    <li>Open lake views near sunset</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">~30 km Southeast</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">3:30 PM – 6:15 PM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Bring sun hat &amp; repellant</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Siem Reap Lotus Farm -->
+          <article class="dest-detail-card" id="lotus-farm">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="sr-lotus-farm.jpg"
+                  alt="Peaceful countryside field and greenery near Siem Reap"
+                />
+                <span class="dest-badge-overlay">Countryside &amp; Lotus</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Siem Reap Lotus Farm</h3>
+                    <span class="dest-khmer-name khmer-text">កសិដ្ឋានផ្កាឈូកសៀមរាប</span>
+                  </div>
+                  <p class="dest-summary">
+                    A peaceful countryside spot near Siem Reap where rows of blooming lotus flowers meet eco-friendly crafts and a calm café setting—great for slow mornings, photography, and a break from busy streets.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Scenic lotus ponds and walkways</li>
+                    <li>Eco-conscious lotus fiber craft demos</li>
+                    <li>Relaxing café break in the countryside</li>
+                    <li>Easy add-on for bike or tuk-tuk rides</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">Near Siem Reap Outskirts</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">8:00 AM – 10:30 AM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Lotus blooms best in morning</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3: CITY & NIGHTLIFE -->
+      <section class="section category-city" id="city-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">City &amp; Nightlife</span>
+            <h2>Pub Street &amp; Night Markets (2 Spots)</h2>
+            <p>Local city spots in downtown Siem Reap for evening dining, strolling, street food, and souvenirs.</p>
+          </div>
+
+          <!-- 11. Pub Street -->
+          <article class="dest-detail-card" id="pub-street">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="pub-street.jpg"
+                  alt="Pub Street evening lights and pedestrian street in Siem Reap"
+                />
+                <span class="dest-badge-overlay">City 01 • Evening Hub</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Pub Street</h3>
+                    <span class="dest-khmer-name khmer-text">ផ្លូវបារ</span>
+                  </div>
+                  <p class="dest-summary">
+                    The lively heart of Siem Reap's evening scene, filled with restaurants, cafes, bars, music, and bright street lights in the town center.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Busy pedestrian street in central Siem Reap</li>
+                    <li>Wide mix of Khmer and international food</li>
+                    <li>Lively night atmosphere and live music</li>
+                    <li>Easy walk from night markets and hotels</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">Central Siem Reap</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">6:00 PM – 11:00 PM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Check menu prices first</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. Night Market -->
+          <article class="dest-detail-card" id="night-market">
+            <div class="dest-detail-grid">
+              <div class="dest-detail-media">
+                <img
+                  src="night-market.png"
+                  alt="Siem Reap Night Market stalls with lanterns and souvenirs"
+                />
+                <span class="dest-badge-overlay">City 02 • Market &amp; Crafts</span>
+              </div>
+              <div class="dest-detail-content">
+                <div>
+                  <div class="dest-detail-header">
+                    <h3>Night Market</h3>
+                    <span class="dest-khmer-name khmer-text">ផ្សាររាត្រី</span>
+                  </div>
+                  <p class="dest-summary">
+                    An evening market area in Siem Reap where visitors shop for souvenirs, silk scarves, clothing, and local street snacks.
+                  </p>
+                  <ul class="dest-highlights">
+                    <li>Souvenirs, crafts, and local gifts</li>
+                    <li>Evening street snacks and drinks</li>
+                    <li>Right next to the central town area</li>
+                    <li>Fun spot for evening strolling</li>
+                  </ul>
+                </div>
+                <div class="dest-specs-grid">
+                  <div class="spec-box">
+                    <span class="spec-label">Location</span>
+                    <span class="spec-value">Near Pub Street, Siem Reap</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Best Time</span>
+                    <span class="spec-value">5:30 PM – 10:00 PM</span>
+                  </div>
+                  <div class="spec-box">
+                    <span class="spec-label">Visitor Tip</span>
+                    <span class="spec-value">Polite bargaining is common</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- Comparison Table -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 1.5rem;">
+          <span class="section-label">At a Glance</span>
+          <h2>Destinations Overview</h2>
+          <p>Compare temples, natural places, and city spots by category, distance, and best time to visit.</p>
+        </div>
+
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th>Place</th>
+              <th>Category</th>
+              <th>Distance</th>
+              <th>Best Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Angkor Wat</strong></td>
+              <td>Temple</td>
+              <td>~6 km</td>
+              <td>Sunrise (Early Morning)</td>
+            </tr>
+            <tr>
+              <td><strong>Bayon Temple</strong></td>
+              <td>Temple</td>
+              <td>~8 km</td>
+              <td>Morning or Late Afternoon</td>
+            </tr>
+            <tr>
+              <td><strong>Ta Prohm</strong></td>
+              <td>Temple</td>
+              <td>~10 km</td>
+              <td>Morning</td>
+            </tr>
+            <tr>
+              <td><strong>Banteay Srei</strong></td>
+              <td>Temple</td>
+              <td>~37 km</td>
+              <td>Morning</td>
+            </tr>
+            <tr>
+              <td><strong>Beng Mealea</strong></td>
+              <td>Temple</td>
+              <td>~65 km</td>
+              <td>Morning to Midday</td>
+            </tr>
+            <tr>
+              <td><strong>Preah Khan</strong></td>
+              <td>Temple</td>
+              <td>~9 km</td>
+              <td>Morning</td>
+            </tr>
+            <tr>
+              <td><strong>Phnom Kulen</strong></td>
+              <td>Mountain &amp; Waterfall</td>
+              <td>~48 km</td>
+              <td>Morning to Midday</td>
+            </tr>
+            <tr>
+              <td><strong>West Baray</strong></td>
+              <td>Lakeside Chill</td>
+              <td>~11 km</td>
+              <td>Late Afternoon / Sunset</td>
+            </tr>
+            <tr>
+              <td><strong>Kampong Phluk</strong></td>
+              <td>Stilt Village &amp; Lake</td>
+              <td>~30 km</td>
+              <td>Afternoon to Sunset</td>
+            </tr>
+            <tr>
+              <td><strong>Siem Reap Lotus Farm</strong></td>
+              <td>Lotus Farm &amp; Chill</td>
+              <td>Outskirts</td>
+              <td>Morning</td>
+            </tr>
+            <tr>
+              <td><strong>Pub Street</strong></td>
+              <td>City &amp; Nightlife</td>
+              <td>City Center</td>
+              <td>Evening</td>
+            </tr>
+            <tr>
+              <td><strong>Night Market</strong></td>
+              <td>City &amp; Nightlife</td>
+              <td>City Center</td>
+              <td>Evening</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Siem Reap Local Guide</h4>
+          <p>
+            A static tourism information website designed to organize Siem Reap's attractions, culture, food, and travel advice into one clear, responsive guide.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="Experience.html">Experiences</a></li>
+            <li><a href="travel-guide.html">Travel Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col" id="about-us">
+          <h4>About Us (Group 6)</h4>
+          <p><strong>Team:</strong> Siem Reapers</p>
+          <ul>
+            <li>Hun Sokheang</li>
+            <li>Taing Meng Kim</li>
+            <li>Theng Sokpheng</li>
+          </ul>
+          <p><strong>Lecturer:</strong> Hok Sochetra</p>
+        </div>
+
+        <div class="footer-col" id="contact">
+          <h4>Contact</h4>
+          <p><strong>Course:</strong> Fundamental Web Design</p>
+          <p><strong>Location:</strong> Siem Reap &amp; Phnom Penh, Cambodia</p>
+          <p><strong>Email:</strong> siemreapers.group6@example.edu.kh</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Siem Reap Local Guide by Siem Reapers (Group 6). Built with HTML5 &amp; CSS3.</span>
+        <span class="khmer-text">អរគុណសម្រាប់ការទស្សនា!</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
