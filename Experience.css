@@ -376,6 +376,31 @@ body {
     margin-right: 0.45rem;
 }
 
+.food-location-photo {
+    margin: 1rem 0;
+}
+
+.food-location-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-location-photo figcaption,
+.food-location-credit {
+    display: block;
+    color: #52615a;
+    font-size: 0.78rem;
+    margin-top: 0.4rem;
+}
+
+.food-location-credit {
+    font-size: 0.72rem;
+    margin-top: 0.2rem;
+}
+
 .experience-info {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -436,6 +461,113 @@ body {
 .experience-button:hover {
     color: #d4a84b;
     text-decoration: none;
+}
+
+.food-location-finder {
+    padding: 2rem;
+    background: #ffffff;
+    border: 1px solid #e2e8e4;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(20, 51, 39, 0.06);
+}
+
+.food-location-heading {
+    max-width: 720px;
+    margin-bottom: 1.5rem;
+}
+
+.food-location-heading h2 {
+    margin: 0.35rem 0 0.5rem;
+    color: #143327;
+    font-size: 1.8rem;
+}
+
+.food-location-heading p,
+.food-location-note {
+    color: #52615a;
+}
+
+.food-location-search-label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #143327;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.food-location-search {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid #cbd6d0;
+    border-radius: 10px;
+    color: #1c2420;
+    font: inherit;
+}
+
+.food-location-search:focus-visible,
+.food-location-link:focus-visible {
+    outline: 3px solid #d4a84b;
+    outline-offset: 3px;
+}
+
+.food-location-count {
+    margin: 1rem 0 0.7rem;
+    color: #52615a;
+    font-size: 0.88rem;
+}
+
+.food-location-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.food-location-card {
+    padding: 1.25rem;
+    border: 1px solid #e2e8e4;
+    border-radius: 12px;
+    background: #fbf9f5;
+}
+
+.food-location-card h3 {
+    margin: 0 0 0.25rem;
+    color: #143327;
+    font-size: 1.15rem;
+}
+
+.food-location-card .food-location-dish {
+    margin: 0;
+    color: #52615a;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.food-location-card p {
+    margin: 0.55rem 0 1rem;
+    color: #52615a;
+    font-size: 0.92rem;
+}
+
+.food-location-link {
+    display: inline-block;
+    color: #143327;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.food-location-empty {
+    grid-column: 1 / -1;
+    padding: 1.25rem;
+    border-radius: 12px;
+    background: #fbf9f5;
+    color: #52615a;
+}
+
+.food-location-note {
+    margin: 1rem 0 0;
+    font-size: 0.82rem;
 }
 
 .experience-ending {
@@ -525,6 +657,18 @@ body {
         padding: 1.35rem;
     }
 
+    .food-location-finder {
+        padding: 1.25rem;
+    }
+
+    .food-location-heading h2 {
+        font-size: 1.45rem;
+    }
+
+    .food-location-grid {
+        grid-template-columns: 1fr;
+    }
+
     .experience-highlights,
     .experience-info {
         grid-template-columns: 1fr;
@@ -543,3 +687,106 @@ body {
         text-align: center;
     }
 } 
+
+.search-btn {
+    background: transparent;
+    color: #d4a84b;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* Modal Background */
+.search-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.search-modal[hidden] {
+    display: none;
+}
+
+/* Search Box */
+.search-box {
+    background: #fbf9f5;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 18px;
+    position: relative;
+    text-align: center;
+}
+
+.close-search {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 28px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* Category Buttons */
+.category-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #143327;
+    border-radius: 10px;
+    background: white;
+    color: #143327;
+    cursor: pointer;
+}
+
+.category-btn:hover {
+    background: #143327;
+    color: #d4a84b;
+}
+
+/* Search Input */
+#searchInput {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#searchForm button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#searchResults {
+    margin-top: 20px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.search-result {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-left: 4px solid #d4a84b;
+    border-radius: 6px;
+}
