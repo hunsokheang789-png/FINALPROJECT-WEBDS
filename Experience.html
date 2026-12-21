@@ -82,8 +82,8 @@
 
                     <div class="experience-image">
                         <img
-                            src="https://www.agoda.com/wp-content/uploads/2024/02/Featured-photo-Cambodia-restaurants-1244x700.jpg"
-                            alt="Traditional Cambodian food">
+                            src="images/experience/khmer-cuisine-main.png"
+                            alt="A spread of traditional Khmer dishes served together">
                         <span class="experience-badge">FOOD & CUISINE</span>
                     </div>
 
@@ -107,6 +107,8 @@
                             <li>Beef Lok Lak – Stir-fried beef with sauce</li>
                             <li>Nom Banh Chok – Traditional Khmer noodles</li>
                             <li>Khmer Desserts – Sweet local treats</li>
+                            <li>Prahok Ktis – Creamy pork dip with fermented fish paste</li>
+                            <li>Kuy Teav – Rice noodle soup with pork or beef</li>
                         </ul>
 
                         <div class="experience-info">
@@ -126,6 +128,26 @@
 
                     </div>
                 </article>
+
+                <section class="food-location-finder" aria-labelledby="food-location-title">
+                    <div class="food-location-heading">
+                        <span class="section-label">EAT LIKE A LOCAL</span>
+                        <h2 id="food-location-title">Find Khmer Restaurants in Siem Reap</h2>
+                    </div>
+
+                    <label class="food-location-search-label" for="food-search">Search restaurants or dishes</label>
+                    <input
+                        id="food-search"
+                        class="food-location-search"
+                        type="search"
+                        placeholder="Try “Mahob” or “Kuy Teav”"
+                        autocomplete="off">
+
+                    <p class="food-location-count" id="food-location-result-count" aria-live="polite"></p>
+                    <div class="food-location-grid" id="food-location-results"></div>
+                    <noscript><p class="food-location-note">Enable JavaScript to search for restaurant locations.</p></noscript>
+                    <p class="food-location-note">Location links open Google Maps searches. Confirm the restaurant, current menu, and opening hours before visiting.</p>
+                </section>
 
             </div>
         </section>
@@ -362,5 +384,6 @@
         </div>
     </footer>
 
+    <script src="Experience.js" defer></script>
 </body>
 </html>
