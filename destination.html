@@ -25,6 +25,21 @@
           <li><a href="travel-guide.html">Travel Guide</a></li>
         </ul>
       </nav>
+      <button id="openSearch" class="search-btn" aria-label="Open search">
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.35-4.35"></path>
+    </svg>
     </div>
   </header>
 
@@ -1014,6 +1029,59 @@
       </div>
     </div>
   </footer>
+  <div id="searchModal" class="search-modal" hidden>
+    <div class="search-box">
+
+        <button id="closeSearch" class="close-search">
+            &times;
+        </button>
+
+        <h2>Explore Siem Reap</h2>
+        <p id="searchInstruction">
+            Where would you like to search?
+        </p>
+
+        <!-- Stage 1: Category selection -->
+        <div id="categoryOptions">
+            <button class="category-btn" data-page="index.html">
+                Home
+            </button>
+
+            <button class="category-btn" data-page="destination.html">
+                Destination
+            </button>
+
+            <button class="category-btn" data-page="travel-guide.html">
+                Travel Guide
+            </button>
+
+            <button class="category-btn" data-page="Experience.html">
+                Experience
+            </button>
+        </div>
+
+        <!-- Stage 2: Keyword input -->
+        <form id="searchForm" hidden>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="What would you like to know?"
+                required
+            >
+
+            <button type="submit">Find</button>
+
+            <button type="button" id="backToCategory">
+                Back
+            </button>
+        </form>
+
+        <!-- Search results -->
+        <div id="searchResults" aria-live="polite"></div>
+
+    </div>
+</div>
+  <script src="search.js"></script>
   <script src="planner.js"></script>
 </body>
 </html>
