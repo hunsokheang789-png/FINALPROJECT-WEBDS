@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="destination.css">
+<link rel="stylesheet" href="Experience.css">
+</head>
+
+<body>
+ 
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">SR</span>
+        <div>
+          <span class="brand-title">Siem Reap Local Guide</span>
+          <span class="brand-sub khmer-text">តោះទៅ chill នៅសៀមរាប!</span>
+        </div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="destination.html">Destinations</a></li>
+
+    <li><a href="Experience.html" class="active">Experiences</a></li>
+
+    <li><a href="travel-guide.html">Travel Guide</a></li>
+</ul>
+      </nav>
+      <button id="openSearch" class="search-btn" aria-label="Open search">
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.35-4.35"></path>
+    </svg>
+    </div>
+  </header>
+
+
+
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <p class="experience-label">DISCOVER THE LOCAL WAY OF LIFE</p>
+                <h1>Experience the Heart of Siem Reap</h1>
+                <p>
+                    Go beyond the temples and discover the flavors,
+                    traditions, markets, and everyday moments that
+                    make Siem Reap special.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2>Discover More Than a Destination</h2>
+                    <p>
+                        Siem Reap offers more than historical attractions.
+                        Experience authentic Cambodian food, explore
+                        traditional markets, learn about Khmer culture,
+                        and enjoy the peaceful countryside.
+                    </p>
+                </div>
+
+                <div class="experience-nav">
+                    <a href="#food">Food & Cuisine</a>
+                    <a href="#markets">Local Markets</a>
+                    <a href="#culture">Khmer Culture</a>
+                    <a href="#nature">Nature & Outdoors</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section section-alt" id="food">
+            <div class="container">
+
+                <article class="experience-detail-card">
+
+                    <div class="experience-image">
+                        <img
+                            src="khmer-cuisine-main.png"
+                            alt="A spread of traditional Khmer dishes served together">
+                        <span class="experience-badge">FOOD & CUISINE</span>
+                    </div>
+
+                    <div class="experience-content">
+
+                        <div class="experience-heading">
+                            <h3>Taste Authentic Khmer Food</h3>
+                            <span class="khmer-text">ម្ហូបខ្មែរ</span>
+                        </div>
+
+                        <p>
+                            Discover the unique flavors of Cambodia through
+                            traditional Khmer dishes. From rich coconut
+                            curries to fresh local ingredients, Cambodian
+                            cuisine offers a delicious experience for every
+                            traveler.
+                        </p>
+
+                        <ul class="experience-highlights">
+                            <li>Fish Amok – Traditional Cambodian curry</li>
+                            <li>Beef Lok Lak – Stir-fried beef with sauce</li>
+                            <li>Nom Banh Chok – Traditional Khmer noodles</li>
+                            <li>Khmer Desserts – Sweet local treats</li>
+                            <li>Prahok Ktis – Creamy pork dip with fermented fish paste</li>
+                            <li>Kuy Teav – Rice noodle soup with pork or beef</li>
+                        </ul>
+
+                        <div class="experience-info">
+                            <div>
+                                <span class="spec-label">BEST TIME</span>
+                                <span class="spec-value">Lunch & Dinner</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">EXPERIENCE</span>
+                                <span class="spec-value">Food Tasting</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">LOCATION</span>
+                                <span class="spec-value">Siem Reap City</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+
+                <section class="food-location-finder" aria-labelledby="food-location-title">
+                    <div class="food-location-heading">
+                        <span class="section-label">EAT LIKE A LOCAL</span>
+                        <h2 id="food-location-title">Find Khmer Restaurants in Siem Reap</h2>
+                    </div>
+
+                    <label class="food-location-search-label" for="food-search">Search restaurants or dishes</label>
+                    <input
+                        id="food-search"
+                        class="food-location-search"
+                        type="search"
+                        placeholder="Try “Mahob” or “Kuy Teav”"
+                        autocomplete="off">
+
+                    <p class="food-location-count" id="food-location-result-count" aria-live="polite"></p>
+                    <div class="food-location-grid" id="food-location-results"></div>
+                    <noscript><p class="food-location-note">Enable JavaScript to search for restaurant locations.</p></noscript>
+                    <p class="food-location-note">Location links open Google Maps searches. Confirm the restaurant, current menu, and opening hours before visiting.</p>
+                </section>
+
+            </div>
+        </section>
+
+        <section class="section" id="markets">
+            <div class="container">
+
+                <article class="experience-detail-card reverse">
+
+                    <div class="experience-image">
+                        <img
+                            src="https://www.asiakingtravel.com/cuploads/files/cambodia-night-market-handicraft-market(2).jpg"
+                            alt="Traditional local market">
+
+                       
+                    </div>
+                        
+                    <div class="experience-content">
+
+                        <div class="experience-heading">
+                            <h3>Explore Traditional Local Markets</h3>
+                            <span class="khmer-text">ផ្សារក្នុងស្រុក</span>
+                        </div>
+
+                        <p>
+                            Walk through the lively markets of Siem Reap
+                            and discover the daily lifestyle of local
+                            people. Explore colorful stalls, handmade
+                            souvenirs, fresh fruits, traditional clothing,
+                            and Cambodian street food.
+                        </p>
+
+                        <ul class="experience-highlights">
+                            <li>Old Market – Browse local products and souvenirs</li>
+                            <li>Made in Cambodia Market – Discover handmade crafts</li>
+                            <li>Local Street Food – Taste traditional snacks</li>
+                            <li>Local Shopping – Explore Cambodian products</li>
+                        </ul>
+
+                        <div class="experience-info">
+                            <div>
+                                <span class="spec-label">BEST TIME</span>
+                                <span class="spec-value">Morning & Evening</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">EXPERIENCE</span>
+                                <span class="spec-value">Shopping & Exploring</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">LOCATION</span>
+                                <span class="spec-value">Siem Reap City</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section section-alt" id="culture">
+            <div class="container">
+
+                <article class="experience-detail-card">
+
+                    <div class="experience-image">
+                        <img
+                            src="https://temples.org/_vercel/image?url=%2Ftemples%2Fcambodia%2Fangkor-wat%2Fgallery%2Fimage-06.jpg&w=1080&q=75"
+                            alt="Traditional Cambodian cultural performance">
+                        <span class="experience-badge">CULTURE & HERITAGE</span>
+                    </div>
+
+                    <div class="experience-content">
+
+                        <div class="experience-heading">
+                            <h3>Discover Traditional Khmer Culture</h3>
+                            <span class="khmer-text">វប្បធម៌ខ្មែរ</span>
+                        </div>
+
+                        <p>
+                            Experience the beauty of Cambodian traditions
+                            through traditional dance, music, arts, and
+                            cultural performances. Learn about the history
+                            and customs that have shaped Khmer identity
+                            throughout generations.
+                        </p>
+
+                        <ul class="experience-highlights">
+                            <li>Apsara Dance – Traditional Khmer performance</li>
+                            <li>Khmer Music – Discover traditional instruments</li>
+                            <li>Local Handicrafts – Explore Cambodian art</li>
+                            <li>Traditional Customs – Learn about Khmer heritage</li>
+                        </ul>
+
+                        <div class="experience-info">
+                            <div>
+                                <span class="spec-label">BEST TIME</span>
+                                <span class="spec-value">Afternoon & Evening</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">EXPERIENCE</span>
+                                <span class="spec-value">Cultural Learning</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">LOCATION</span>
+                                <span class="spec-value">Siem Reap City</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section" id="nature">
+            <div class="container">
+
+                <article class="experience-detail-card reverse">
+
+                    <div class="experience-image">
+                        <img
+                            src="https://4.bp.blogspot.com/-N9P7NDYHzqk/WttmBkiIb9I/AAAAAAAAAGs/eSk_cpzG2l0JE9IZQnmkMr36wFNoN_wmgCLcBGAs/s1600/phnom-bakheng.jpg"
+                            alt="Green Cambodian countryside">
+                        <span class="experience-badge">NATURE & OUTDOORS</span>
+                    </div>
+
+                    <div class="experience-content">
+
+                        <div class="experience-heading">
+                            <h3>Enjoy the Beauty of Nature</h3>
+                            <span class="khmer-text">ធម្មជាតិ</span>
+                        </div>
+
+                        <p>
+                            Escape the busy city and explore the peaceful
+                            countryside around Siem Reap. Discover rural
+                            landscapes, traditional villages, beautiful
+                            scenery, and the everyday life of Cambodian
+                            communities.
+                        </p>
+
+                        <ul class="experience-highlights">
+                            <li>Tonle Sap Lake – Explore floating villages</li>
+                            <li>Rural Villages – Discover traditional lifestyles</li>
+                            <li>Countryside Cycling – Enjoy scenic surroundings</li>
+                            <li>Sunset Views – Appreciate beautiful landscapes</li>
+                        </ul>
+
+                        <div class="experience-info">
+                            <div>
+                                <span class="spec-label">BEST TIME</span>
+                                <span class="spec-value">Early Morning</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">EXPERIENCE</span>
+                                <span class="spec-value">Outdoor Adventure</span>
+                            </div>
+                            <div>
+                                <span class="spec-label">LOCATION</span>
+                                <span class="spec-value">Siem Reap Countryside</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="experience-ending">
+            <div class="container">
+                <span class="section-label">YOUR JOURNEY STARTS HERE</span>
+                <h2>Make Every Moment in Siem Reap Special</h2>
+                <p>
+                    Experience the culture, taste the food, meet the locals,
+                    and discover the beauty of Cambodia beyond the temples.
+                </p>
+                <a href="destination.html" class="experience-button">
+                    EXPLORE DESTINATIONS →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-col">
+                    <h4>SIEM REAP LOCAL GUIDE</h4>
+                    <p>
+                        Your guide to discovering the attractions,
+                        culture, food, and experiences of Siem Reap.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>QUICK LINKS</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="experiences.html">Experiences</a></li>
+                        <li><a href="travel-guide.html">Travel Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>EXPERIENCES</h4>
+                    <ul>
+                        <li><a href="#food">Khmer Food</a></li>
+                        <li><a href="#markets">Local Markets</a></li>
+                        <li><a href="#culture">Khmer Culture</a></li>
+                        <li><a href="#nature">Nature & Outdoors</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>ABOUT US</h4>
+                    <p>Group 6 – Siem Reapers</p>
+                    <p>Fundamental Web Design</p>
+                    <p>Developed using HTML5 & CSS3</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Siem Reap Local Guide. All Rights Reserved.</p>
+                <p>Made with care in Cambodia.</p>
+            </div>
+
+        </div>
+    </footer>
+    <div id="searchModal" class="search-modal" hidden>
+    <div class="search-box">
+
+        <button id="closeSearch" class="close-search">
+            &times;
+        </button>
+
+        <h2>Explore Siem Reap</h2>
+        <p id="searchInstruction">
+            Where would you like to search?
+        </p>
+
+        <!-- Stage 1: Category selection -->
+        <div id="categoryOptions">
+            <button class="category-btn" data-page="index.html">
+                Home
+            </button>
+
+            <button class="category-btn" data-page="destination.html">
+                Destination
+            </button>
+
+            <button class="category-btn" data-page="travel-guide.html">
+                Travel Guide
+            </button>
+
+            <button class="category-btn" data-page="Experience.html">
+                Experience
+            </button>
+        </div>
+
+        <!-- Stage 2: Keyword input -->
+        <form id="searchForm" hidden>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="What would you like to know?"
+                required
+            >
+
+            <button type="submit">Find</button>
+
+            <button type="button" id="backToCategory">
+                Back
+            </button>
+        </form>
+
+        <!-- Search results -->
+        <div id="searchResults" aria-live="polite"></div>
+
+    </div>
+</div>
+  <script src="search.js"></script>
+    <script src="Experience.js" defer></script>
+</body>
+</html>

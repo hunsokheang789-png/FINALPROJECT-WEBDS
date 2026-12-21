@@ -1,0 +1,1 @@
+searchInput.addEventListener("input", renderFoodLocations);
