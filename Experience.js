@@ -3,47 +3,42 @@ const foodDishes = [
     name: "Fish Amok",
     description: "Traditional Cambodian curry",
     restaurant: "Mahob Khmer Cuisine",
-    image:
-      "file:///D:/FINALPROJECT-WEB/FINALPROJECT-WEBDS-CLEAN/images/experience/fish-amok-marcin-konsek.jpg",
+    image: "fish-amok-marcin-konsek.jpg",
     alt: "Fish amok curry in a banana-leaf cup",
   },
   {
     name: "Beef Lok Lak",
     description: "Stir-fried beef with sauce",
     restaurant: "Mahob Khmer Cuisine",
-    image:
-      "file:///D:/FINALPROJECT-WEB/FINALPROJECT-WEBDS-CLEAN/images/experience/beef-lok-lak-james-antrobus.jpg",
+    image: "beef-lok-lak-james-antrobus.jpg",
     alt: "Beef lok lak served with rice and a fried egg",
   },
   {
     name: "Nom Banh Chok",
     description: "Traditional Khmer noodles",
     restaurant: "Amok Restaurant",
-    image:
-      "file:///D:/FINALPROJECT-WEB/FINALPROJECT-WEBDS-CLEAN/images/experience/nom-banh-chok-thomas-wanhoff.jpg",
+    image: "nom-banh-chok-thomas-wanhoff.jpg",
     alt: "Bowl of nom banh chok Khmer noodles with herbs",
   },
   {
     name: "Khmer Desserts",
     description: "Sweet local treats",
     restaurant: "Mahob Khmer Cuisine",
-    image: "https://i.ytimg.com/vi/sNbOG7NuQC4/maxresdefault.jpg",
+    image: "num-ansom-engsamnang.jpg",
     alt: "Traditional Khmer dessert",
   },
   {
     name: "Prahok Ktis",
     description: "Creamy pork dip with fermented fish paste",
     restaurant: "Cuisine Wat Damnak",
-    image:
-      "file:///D:/FINALPROJECT-WEB/FINALPROJECT-WEBDS-CLEAN/images/experience/prahok-ktis.jpg",
+    image: "prahok-ktis.jpg",
     alt: "Prahok ktis, a pork and fermented-fish dip",
   },
   {
     name: "Kuy Teav",
     description: "Rice noodle soup with pork or beef",
     restaurant: "Malis Siem Reap",
-    image:
-      "file:///D:/FINALPROJECT-WEB/FINALPROJECT-WEBDS-CLEAN/images/experience/kuy-teav.jpg",
+    image: "kuy-teav.jpg",
     alt: "Bowl of Cambodian kuy teav rice noodle soup",
   },
 ];
